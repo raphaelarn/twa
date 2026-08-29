@@ -1,0 +1,14 @@
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\config\HibernateUtil.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\dao\AffecterDAO.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\dao\EmployeDAO.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\dao\LieuDAO.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\model\Affecter.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\model\AffecterId.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\model\Employe.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\model\Lieu.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\service\AffecterService.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\service\EmployeService.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\service\LieuService.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\servlet\AffecterServlet.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\servlet\EmployeServlet.java
+D:\PROJETS\twa-main\src\main\java\com\example\gestion\servlet\LieuServlet.java
