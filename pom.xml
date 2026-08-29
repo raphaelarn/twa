@@ -60,9 +60,9 @@
 
         <!-- Jakarta EL (nécessaire pour Hibernate + JSTL hors conteneur complet) -->
         <dependency>
-            <groupId>org.glassfish</groupId>
-            <artifactId>jakarta.el</artifactId>
-            <version>${jakarta.el.version}</version>
+            <groupId>org.glassfish.expressly</groupId>
+            <artifactId>expressly</artifactId>
+            <version>5.0.0</version>
         </dependency>
 
         <!-- Logging -->
