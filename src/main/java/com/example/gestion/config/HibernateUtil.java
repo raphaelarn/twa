@@ -31,11 +31,9 @@ public class HibernateUtil {
                 configuration.setProperty("hibernate.connection.password", password);
             }
 
-            ServiceRegistry registry = new StandardServiceRegistryBuilder()
-                    .applySettings(configuration.getProperties())
-                    .build();
-
-            return configuration.buildSessionFactory(registry);
+            // Cette ligne crée correctement la session tout en préservant le mapping de vos classes
+            return configuration.buildSessionFactory();
+            
         } catch (Exception e) {
             throw new ExceptionInInitializerError("Erreur initialisation Hibernate : " + e);
         }
